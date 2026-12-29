@@ -1,0 +1,6 @@
+{
+  "name": "Aurelia Diagnostics",
+  "description": "Clinical pathology laboratory and diagnostic centre featuring test catalog, online booking with home collection, digital report verification, and LIMS operations dashboard.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
